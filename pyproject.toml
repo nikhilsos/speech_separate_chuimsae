@@ -1,0 +1,10 @@
+[project]
+name = "source_separation"
+version = "0.1.0"
+description = "A project for source separation using Python 3.12 and uv."
+authors = ["Your Name <your.email@example.com>"]
+readme = "README.md"
+requires-python = ">=3.12"
+
+[tool.uv]
+# uv-specific settings can go here

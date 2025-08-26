@@ -1,0 +1,11 @@
+._source_separation/
+__pycache__/
+*.pyc
+.env
+*.env
+.DS_Store
+.ipynb_checkpoints/
+
+# Ignore all wav audio files
+*.wav
+data/**/*.wav
