@@ -1,0 +1,10 @@
+Databases:
+  MyMixDB: /home/nikhil/source_separation/data
+Protocols:
+  MyMixDB:
+    Separation:
+      myset:
+        train:
+          - train.csv
+        development:
+          - validation.csv

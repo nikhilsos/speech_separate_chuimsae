@@ -1,0 +1,2 @@
+uri,mix,sources
+28,train/mix/28.wav,train/drum/28.wav;train/drummer_voice/28.wav;train/singer_voice/28.wav

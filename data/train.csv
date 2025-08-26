@@ -1,0 +1,9 @@
+uri,mix,sources
+19,train/mix/19.wav,train/drum/19.wav;train/drummer_voice/19.wav;train/singer_voice/19.wav
+23,train/mix/23.wav,train/drum/23.wav;train/drummer_voice/23.wav;train/singer_voice/23.wav
+26,train/mix/26.wav,train/drum/26.wav;train/drummer_voice/26.wav;train/singer_voice/26.wav
+42,train/mix/42.wav,train/drum/42.wav;train/drummer_voice/42.wav;train/singer_voice/42.wav
+47,train/mix/47.wav,train/drum/47.wav;train/drummer_voice/47.wav;train/singer_voice/47.wav
+48,train/mix/48.wav,train/drum/48.wav;train/drummer_voice/48.wav;train/singer_voice/48.wav
+51,train/mix/51.wav,train/drum/51.wav;train/drummer_voice/51.wav;train/singer_voice/51.wav
+8,train/mix/8.wav,train/drum/8.wav;train/drummer_voice/8.wav;train/singer_voice/8.wav

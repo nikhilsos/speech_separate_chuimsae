@@ -4,7 +4,7 @@ from transformers import AutoModelForAudioFrameClassification, TrainingArguments
 import soundfile as sf
 
 # CONFIGURATION
-DATA_DIR = '../data/audio3src/'  # Path to your audio data
+DATA_DIR = '../data/'  # Path to your audio data
 MODEL_ID = 'speechbrain/sepformer-wsj02mix'
 OUTPUT_DIR = '../results_hf/'
 EPOCHS = 10
@@ -65,7 +65,7 @@ def main():
 
     # Prepare Hugging Face datasets
     train_data = make_hf_dataset('train')
-    val_data = make_hf_dataset('validation')
+    val_data = make_hf_dataset('test')
     train_dataset = [preprocess({'mix': m, 'sources': s}) for m, s in zip(train_data['mix'], train_data['sources'])]
     val_dataset = [preprocess({'mix': m, 'sources': s}) for m, s in zip(val_data['mix'], val_data['sources'])]
 
