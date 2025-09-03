@@ -4,10 +4,19 @@ import random
 from pathlib import Path
 from collections import defaultdict
 import soundfile as sf
+import numpy as np
+import torchaudio
+import torch
 
 def wav_info(path: Path):
     info = sf.info(str(path))
     return info.samplerate, info.channels, info.frames
+
+def resample_and_pad(audio_path, target_sr):
+    data, sr = sf.read(audio_path)
+    if sr != target_sr:
+        data = torchaudio.functional.resample(torch.tensor(data), sr, target_sr).numpy()
+    return data, target_sr
 
 def main():
     ap = argparse.ArgumentParser()

@@ -2,11 +2,9 @@
 import warnings
 warnings.filterwarnings("ignore")
 from pyannote.audio import Pipeline
-pipeline = Pipeline.from_pretrained(
-  "pyannote/speech-separation-ami-1.0",
-  use_auth_token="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")
 
-
+pipeline = Pipeline.from_pretrained('/home/nikhil/source_separation/src/lightning_logs/version_18/checkpoints/last.ckpt'
+)
 
 # run the pipeline on an audio file
 diarization, sources = pipeline("52.wav")
